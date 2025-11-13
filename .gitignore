@@ -1,0 +1,71 @@
+# Sistema de Ponencias y Exposiciones - Tracert System EAS
+# .gitignore
+
+# Vendor (Composer)
+/vendor/
+composer.lock
+
+# Configuración sensible
+/config/config.local.php
+db.txt
+
+# Uploads
+/uploads/**
+!/uploads/.gitkeep
+
+# Logs
+/logs/**
+!/logs/.gitkeep
+*.log
+
+# Cache
+/cache/
+*.cache
+
+# Archivos temporales
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+.phpintel/
+_ide_helper.php
+
+# Sistema operativo
+.DS_Store
+.AppleDouble
+.LSOverride
+.Spotlight-V100
+.Trashes
+._*
+desktop.ini
+$RECYCLE.BIN/
+
+# Backups
+*.sql
+*.bak
+*.backup
+*.old
+
+# Node modules (si se usa)
+node_modules/
+package-lock.json
+
+# Certificados SSL
+*.pem
+*.key
+*.crt
+
+# Archivos de entorno
+.env
+.env.local
+.env.*.local
+
